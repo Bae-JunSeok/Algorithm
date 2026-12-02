@@ -37,6 +37,7 @@ public class BOJ19592 {
 
             if(canWinWithoutBoost){
                 sb.append(0).append("\n");
+                continue;
             }
 
             double minTime = Double.MAX_VALUE;
